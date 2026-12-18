@@ -6,8 +6,14 @@ public class Main {
     public static void main(String[] args) {
         Arrayss obj =new Arrayss();
         int []numbers=new int [5];
-        int  [] numbers2={1,8,4,2,5,78};
-        int result=obj.linearSearch(numbers2,78);
+        int  [] numbers2={1,88,4,2,5,78,6,3,80};
+        Arrays.sort(numbers2);
+        obj.traversal(numbers2);
+
+
+//
+
+        int result=obj.binarySearch(numbers2,780,0,numbers2.length-1);
         if (result!=-1)
             System.out.println("found at index"+result);
         else

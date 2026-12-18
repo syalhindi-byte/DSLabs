@@ -54,7 +54,37 @@ public class Arrayss {
                 return i;
         }
         return -1;
+    }//a={3,7,9,11,15,19}  s=15    f=3   l=5
+    public int binarySearch(int []a ,int svalue, int findex, int lindex){
+   while(findex<=lindex) {
+       int mid = (findex + lindex) / 2;   //4
+       if (svalue == a[mid])
+           return mid;
+       if (svalue > a[mid])
+           findex = mid + 1;  //3
+       if (svalue < a[mid])
+           lindex = mid - 1;
+   }
+   return -1;
     }
+    public int binarySearch(int []a ,int svalue){
+        int findex=0;
+        int lindex=a.length-1;
+        while(findex<=lindex) {
+            int mid = (findex + lindex) / 2;   //4
+            if (svalue == a[mid])
+                return mid;
+            if (svalue > a[mid])
+                findex = mid + 1;  //3
+            if (svalue < a[mid])
+                lindex = mid - 1;
+        }
+        return -1;
+    }
+
+
+
+
 }
 
 
