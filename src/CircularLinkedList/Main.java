@@ -2,7 +2,7 @@ package CircularLinkedList;
 
 public class Main {
     public static void main(String[] args) {
-        CircularLinkedList<Integer> clist=new CircularLinkedList<>(Integer);
+        CircularLinkedList<Integer> clist=new CircularLinkedList<Integer>();
         clist.addFirst(1);
         clist.addFirst(3);
         clist.addFirst(2);

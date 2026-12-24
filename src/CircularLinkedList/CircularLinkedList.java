@@ -76,7 +76,7 @@ public void display(){
     do{
         System.out.println(temp.getElement());
         temp=temp.getNext();
-    }while (temp=tail.getNext());
+    }while (temp!=tail.getNext());
     System.out.println("go first"+temp.getElement());
 }
 
@@ -87,28 +87,28 @@ public void display(){
 
 
 
-    class Node<E>{
+class Node<E>{
      private  E element;
      private  Node<E> next;
 
-     public Node(Node<E> NEXT, E element) {
-         this.next = NEXT;
+public Node( E element, Node<E> next) {
+         this.next = next;
          this.element = element;
      }
 
-     public E getElement() {
+public E getElement() {
          return element;
      }
 
-     public void setElement(E element) {
+public void setElement(E element) {
          this.element = element;
      }
 
-     public Node<E> getNext() {
+public Node<E> getNext() {
          return next;
      }
 
-     public void setNext(Node<E> next) {
+public void setNext(Node<E> next) {
          this.next = next;
      }
  }
